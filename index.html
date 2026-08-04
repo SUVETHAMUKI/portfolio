@@ -1,0 +1,1122 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Suvethamuki Thangaraj — Data Analyst &amp; Software Developer</title>
+<meta name="description" content="Suvethamuki Thangaraj — Aspiring Data Analyst & Software Developer | Excel, Power BI, Tableau, SQL, Python & Java | M.Sc Computer Science Student at Pondicherry University.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #080B11;
+    --bg-soft: #0E1422;
+    --text: #F8FAFC;
+    --text-soft: #94A3B8;
+    --text-muted: #64748B;
+    --border: rgba(255, 255, 255, 0.12);
+    --border-glow: rgba(59, 130, 246, 0.6);
+    --primary: #3B82F6;
+    --primary-dark: #2563EB;
+    --accent-purple: #A855F7;
+    --accent-teal: #14B8A6;
+    --glass-bg: rgba(14, 20, 34, 0.75);
+    --glass-hover: rgba(20, 28, 48, 0.92);
+    --max: 1160px;
+  }
+
+  [data-theme="light"] {
+    --bg: #FAFBFD;
+    --bg-soft: #F1F5F9;
+    --text: #0F172A;
+    --text-soft: #475569;
+    --text-muted: #64748B;
+    --border: rgba(226, 232, 240, 0.8);
+    --border-glow: rgba(37, 99, 235, 0.4);
+    --primary: #2563EB;
+    --primary-dark: #1D4ED8;
+    --accent-purple: #7C3AED;
+    --accent-teal: #0D9488;
+    --glass-bg: rgba(255, 255, 255, 0.75);
+    --glass-hover: rgba(255, 255, 255, 0.92);
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+    position: relative;
+    transition: background-color 0.35s ease, color 0.35s ease;
+  }
+
+  /* ---- AMBIENT LUMINOUS GLOW MESH BACKGROUND ---- */
+  .ambient-glow {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none;
+    z-index: -1;
+    overflow: hidden;
+  }
+
+  .glow-orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(140px);
+    opacity: 0.45;
+    animation: floatGlow 16s ease-in-out infinite alternate;
+  }
+
+  .orb-1 {
+    width: 550px;
+    height: 550px;
+    background: #1E3A8A;
+    top: -15%;
+    left: 5%;
+  }
+
+  .orb-2 {
+    width: 500px;
+    height: 500px;
+    background: #3B0764;
+    top: 25%;
+    right: -10%;
+    animation-delay: -6s;
+  }
+
+  .orb-3 {
+    width: 600px;
+    height: 600px;
+    background: #045D56;
+    bottom: -15%;
+    left: 20%;
+    animation-delay: -12s;
+  }
+
+  [data-theme="light"] .orb-1 { background: #DBEAFE; }
+  [data-theme="light"] .orb-2 { background: #E0E7FF; }
+  [data-theme="light"] .orb-3 { background: #F3E8FF; }
+
+  @keyframes floatGlow {
+    0% { transform: translate(0, 0) scale(1); }
+    100% { transform: translate(45px, 35px) scale(1.1); }
+  }
+
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  ul {
+    list-style: none;
+  }
+
+  img {
+    max-width: 100%;
+    display: block;
+  }
+
+  .container {
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  section {
+    padding: 100px 0;
+    position: relative;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+  }
+
+  /* ---- STICKY FROSTED GLASS NAV ---- */
+  header {
+    position: sticky;
+    top: 16px;
+    z-index: 1000;
+    padding: 0 20px;
+    display: flex;
+    justify-content: center;
+  }
+
+  nav {
+    max-width: var(--max);
+    width: 100%;
+    background: var(--glass-bg);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid var(--border);
+    border-radius: 99px;
+    padding: 12px 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.45), 0 0 1px 1px rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+  }
+
+  [data-theme="light"] nav {
+    box-shadow: 0 20px 40px -15px rgba(15, 23, 42, 0.08), 0 0 1px 1px rgba(255, 255, 255, 0.9);
+  }
+
+  .logo {
+    font-weight: 800;
+    font-size: 18px;
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .logo .pulse-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--primary);
+    box-shadow: 0 0 12px var(--primary);
+  }
+
+  .nav-menu-group {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 28px;
+    font-size: 14px;
+    font-weight: 600;
+  }
+
+  .nav-links a {
+    color: var(--text-soft);
+    padding: 6px 14px;
+    border-radius: 99px;
+    transition: all 0.25s ease;
+  }
+
+  .nav-links a:hover {
+    color: var(--text);
+    background: rgba(59, 130, 246, 0.12);
+  }
+
+  .nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .btn-theme-toggle {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--glass-bg);
+    border: 1px solid var(--border);
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.25s ease;
+  }
+
+  .btn-theme-toggle:hover {
+    transform: rotate(20deg) scale(1.08);
+    border-color: var(--primary);
+  }
+
+  .nav-cta {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+    color: #FFFFFF;
+    padding: 10px 22px;
+    border-radius: 99px;
+    font-size: 14px;
+    font-weight: 700;
+    box-shadow: 0 8px 20px -4px rgba(59, 130, 246, 0.5);
+    transition: all 0.3s ease;
+  }
+
+  .nav-cta:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 25px -4px rgba(59, 130, 246, 0.7);
+  }
+
+  @media (max-width: 850px) {
+    .nav-links {
+      display: none;
+    }
+  }
+
+  /* ---- HERO WITH GLASS & GLOW ---- */
+  .hero {
+    padding: 110px 0 90px;
+    text-align: center;
+  }
+
+  .avatar-ring-wrapper {
+    position: relative;
+    width: 156px;
+    height: 156px;
+    margin: 0 auto 32px;
+  }
+
+  .avatar-ring-glow {
+    position: absolute;
+    inset: -5px;
+    border-radius: 50%;
+    background: conic-gradient(#3B82F6, #A855F7, #14B8A6, #3B82F6);
+    filter: blur(14px);
+    opacity: 0.9;
+    animation: rotateRing 8s linear infinite;
+  }
+
+  @keyframes rotateRing {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+
+  .avatar-ring {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: var(--bg);
+    border: 3px solid rgba(255, 255, 255, 0.18);
+    object-fit: cover;
+    object-position: center top;
+    box-shadow: 0 15px 35px -5px rgba(0, 0, 0, 0.65);
+  }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(30, 41, 59, 0.75);
+    backdrop-filter: blur(12px);
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 700;
+    padding: 8px 18px;
+    border-radius: 999px;
+    margin-bottom: 24px;
+    border: 1px solid rgba(59, 130, 246, 0.4);
+    box-shadow: 0 4px 15px -3px rgba(59, 130, 246, 0.25);
+  }
+
+  [data-theme="light"] .badge {
+    background: rgba(239, 246, 255, 0.85);
+    border-color: rgba(191, 219, 254, 0.9);
+  }
+
+  .badge::before {
+    content: '';
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #22C55E;
+    box-shadow: 0 0 10px #22C55E;
+  }
+
+  .hero h1 {
+    font-size: clamp(38px, 6vw, 64px);
+    line-height: 1.1;
+    max-width: 18ch;
+    margin: 0 auto;
+    color: var(--text);
+  }
+
+  .hero h1 span {
+    background: linear-gradient(135deg, #3B82F6 0%, #A855F7 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .hero p {
+    max-width: 62ch;
+    margin: 24px auto 0;
+    color: var(--text-soft);
+    font-size: 18px;
+    line-height: 1.7;
+  }
+
+  .hero-cta {
+    margin-top: 40px;
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .btn {
+    padding: 15px 30px;
+    border-radius: 99px;
+    font-size: 14px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    cursor: pointer;
+  }
+
+  .btn-primary {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+    color: #FFFFFF;
+    box-shadow: 0 12px 28px -6px rgba(59, 130, 246, 0.5);
+  }
+
+  .btn-primary:hover {
+    transform: translateY(-3px) scale(1.03);
+    box-shadow: 0 18px 36px -6px rgba(59, 130, 246, 0.75);
+  }
+
+  .btn-outline {
+    background: var(--glass-bg);
+    backdrop-filter: blur(16px);
+    border: 1px solid var(--border);
+    color: var(--text);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  }
+
+  .btn-outline:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(59, 130, 246, 0.25);
+  }
+
+  /* ---- CURSOR SPOTLIGHT & HOVER GLASS CARDS (.glow-card) ---- */
+  .glow-card {
+    position: relative;
+    background: var(--glass-bg);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    overflow: hidden;
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease;
+  }
+
+  /* Dynamic spotlight element generated by JavaScript */
+  .glow-card .spotlight-overlay {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    background: radial-gradient(600px circle at var(--mouse-x, 0px) var(--mouse-y, 0px), rgba(59, 130, 246, 0.25), transparent 40%);
+    z-index: 1;
+  }
+
+  .glow-card:hover .spotlight-overlay {
+    opacity: 1;
+  }
+
+  .glow-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--border-glow);
+    box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.75), 0 0 25px rgba(59, 130, 246, 0.25);
+  }
+
+  [data-theme="light"] .glow-card:hover {
+    box-shadow: 0 25px 50px -15px rgba(37, 99, 235, 0.15), 0 0 20px rgba(37, 99, 235, 0.1);
+  }
+
+  /* ---- SECTION HEAD ---- */
+  .section-head {
+    text-align: center;
+    max-width: 660px;
+    margin: 0 auto 64px;
+  }
+
+  .eyebrow {
+    font-size: 13px;
+    font-weight: 800;
+    color: var(--primary);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 12px;
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 99px;
+    background: rgba(59, 130, 246, 0.12);
+    border: 1px solid rgba(59, 130, 246, 0.3);
+  }
+
+  .section-head h2 {
+    font-size: clamp(30px, 4.5vw, 42px);
+  }
+
+  .section-head p {
+    color: var(--text-soft);
+    margin-top: 14px;
+    font-size: 17px;
+  }
+
+  /* ---- ABOUT & SKILLS ---- */
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 64px;
+    align-items: center;
+  }
+
+  .about-text p {
+    color: var(--text-soft);
+    margin-bottom: 18px;
+    font-size: 17px;
+    line-height: 1.7;
+  }
+
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+
+  .skill-card {
+    position: relative;
+    background: var(--glass-bg);
+    backdrop-filter: blur(16px);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 18px 20px;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: all 0.3s ease;
+  }
+
+  .skill-card::before {
+    content: '★';
+    color: var(--primary);
+    font-size: 16px;
+  }
+
+  .skill-card:hover {
+    transform: translateY(-3px) scale(1.02);
+    border-color: var(--primary);
+    background: var(--glass-hover);
+    box-shadow: 0 10px 25px rgba(59, 130, 246, 0.2);
+  }
+
+  @media (max-width: 850px) {
+    .about-grid {
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+  }
+
+  /* ---- PROJECTS ---- */
+  .project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+  }
+
+  .project-img-box {
+    width: 100%;
+    height: 240px;
+    background: var(--bg-soft);
+    border-bottom: 1px solid var(--border);
+    overflow: hidden;
+    position: relative;
+  }
+
+  .project-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+    transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .glow-card:hover .project-img-box img {
+    transform: scale(1.06);
+  }
+
+  .project-content {
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex: 1;
+    position: relative;
+    z-index: 2;
+  }
+
+  .project-tag {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--primary);
+    background: rgba(59, 130, 246, 0.15);
+    border: 1px solid rgba(59, 130, 246, 0.35);
+    padding: 6px 14px;
+    border-radius: 99px;
+    display: inline-block;
+    margin-bottom: 16px;
+    width: fit-content;
+  }
+
+  .project-content h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+    color: var(--text);
+  }
+
+  .project-content p {
+    color: var(--text-soft);
+    font-size: 15px;
+    margin-bottom: 22px;
+    line-height: 1.6;
+  }
+
+  .tech-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 24px;
+  }
+
+  .tech-pill {
+    font-size: 12px;
+    color: var(--text-soft);
+    background: rgba(30, 41, 59, 0.6);
+    border: 1px solid var(--border);
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-weight: 600;
+  }
+
+  [data-theme="light"] .tech-pill {
+    background: rgba(241, 245, 249, 0.9);
+  }
+
+  .project-links-row {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+  }
+
+  .btn-proj-link {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--primary);
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: transform 0.2s ease;
+  }
+
+  .btn-proj-link:hover {
+    transform: translateX(4px);
+  }
+
+  @media (max-width: 850px) {
+    .project-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  /* ---- 7 CERTIFICATES ---- */
+  .cert-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .cert-card {
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    z-index: 2;
+  }
+
+  .cert-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.2) 0%, rgba(168, 85, 247, 0.2) 100%);
+    border: 1px solid rgba(59, 130, 246, 0.4);
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 15px;
+    margin-bottom: 16px;
+  }
+
+  .cert-card h4 {
+    font-size: 16px;
+    margin-bottom: 8px;
+    color: var(--text);
+  }
+
+  .cert-card span {
+    font-size: 13px;
+    color: var(--text-soft);
+    margin-bottom: 18px;
+    display: block;
+    line-height: 1.5;
+  }
+
+  .cert-link {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--primary);
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.2s ease;
+  }
+
+  .cert-link:hover {
+    transform: translateX(4px);
+  }
+
+  @media (max-width: 950px) {
+    .cert-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 600px) {
+    .cert-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  /* ---- LUXURY SAPPHIRE CONTACT BLOCK ---- */
+  .contact-box {
+    position: relative;
+    background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+    color: #FFFFFF;
+    border-radius: 28px;
+    padding: 72px 56px;
+    text-align: center;
+    overflow: hidden;
+    box-shadow: 0 30px 60px -15px rgba(0, 0, 0, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+  }
+
+  .contact-box::before {
+    content: '';
+    position: absolute;
+    width: 450px;
+    height: 450px;
+    background: radial-gradient(circle, rgba(59, 130, 246, 0.45), transparent 70%);
+    top: -50%;
+    right: -20%;
+    pointer-events: none;
+  }
+
+  .contact-box h2 {
+    color: #FFFFFF;
+    font-size: clamp(28px, 4.5vw, 40px);
+    position: relative;
+    z-index: 2;
+  }
+
+  .contact-box p {
+    color: #CBD5E1;
+    margin-top: 14px;
+    max-width: 54ch;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 17px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .contact-box .hero-cta {
+    margin-top: 36px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .contact-box .btn-primary {
+    background: linear-gradient(135deg, #3B82F6 0%, #2563EB 100%);
+    color: #FFFFFF;
+    box-shadow: 0 10px 25px rgba(59, 130, 246, 0.5);
+  }
+
+  .contact-box .btn-primary:hover {
+    transform: translateY(-3px) scale(1.03);
+    box-shadow: 0 15px 35px rgba(59, 130, 246, 0.75);
+  }
+
+  .contact-box .btn-outline {
+    border-color: rgba(255, 255, 255, 0.25);
+    color: #FFFFFF;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+  }
+
+  .contact-box .btn-outline:hover {
+    border-color: #FFFFFF;
+    background: rgba(255, 255, 255, 0.18);
+  }
+
+  footer {
+    padding: 40px 0;
+    text-align: center;
+    color: var(--text-soft);
+    font-size: 14px;
+    background: transparent;
+  }
+</style>
+</head>
+<body>
+
+<!-- AMBIENT LUMINOUS GLOW BACKGROUND -->
+<div class="ambient-glow" aria-hidden="true">
+  <div class="glow-orb orb-1"></div>
+  <div class="glow-orb orb-2"></div>
+  <div class="glow-orb orb-3"></div>
+</div>
+
+<!-- STICKY FROSTED GLASS NAV -->
+<header>
+  <nav>
+    <a href="#" class="logo">
+      <span class="pulse-dot"></span> Suvethamuki T.
+    </a>
+    <div class="nav-menu-group">
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="btn-theme-toggle" id="themeToggle" aria-label="Toggle Dark/Light Mode" title="Toggle Dark/Light Theme">💡</button>
+        <a href="Suvethamuki_T_Resume.pdf" download="Suvethamuki_T_Resume.pdf" class="nav-cta">Résumé ↓</a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<!-- HERO SECTION WITH HOVER GLOW & AVATAR RING -->
+<section class="hero">
+  <div class="container">
+    <div class="avatar-ring-wrapper">
+      <div class="avatar-ring-glow"></div>
+      <img src="assets/suvethamuki-portrait.jpg?v=3" alt="Suvethamuki Thangaraj — Data Analyst &amp; Software Developer" class="avatar-ring">
+    </div>
+    <span class="badge">Available for Entry-Level Roles &amp; Internships</span>
+    <h1>Data Analyst &amp; <span>Software Developer</span></h1>
+    <p>M.Sc. Computer Science Student at Pondicherry University &amp; B.Sc. graduate from Gandhigram Rural University. Turning raw data into executive decisions and engineering secure full-stack web applications.</p>
+    <div class="hero-cta">
+      <a href="#projects" class="btn btn-primary">View Shipped Projects ↗</a>
+      <a href="#contact" class="btn btn-outline">Get in Touch</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT & SKILLS SECTION -->
+<section id="about">
+  <div class="container about-grid">
+    <div class="about-text">
+      <span class="eyebrow">About Me</span>
+      <h2 style="margin-bottom:18px;">A bit about how I work</h2>
+      <p>I'm an M.Sc. Computer Science student at Pondicherry University (following my B.Sc. at Gandhigram Rural University - DTBU) who spends my time shipping real software systems — executive BI dashboards, client-side encryption suites, and AI e-commerce platforms.</p>
+      <p>My work sits at the intersection of data analytics and software engineering: I enjoy uncovering strategic insights in Excel, SQL, and Power BI just as much as engineering secure OOP Java architectures and JavaScript web applications.</p>
+      <div class="hero-cta" style="justify-content:flex-start;">
+        <a href="Suvethamuki_T_Resume.pdf" download="Suvethamuki_T_Resume.pdf" class="btn btn-primary">Download PDF Résumé ↓</a>
+        <a href="Suvethamuki_Resume.docx" download="Suvethamuki_Resume.docx" class="btn btn-outline">Word DOCX ↓</a>
+      </div>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card glow-card"><div class="spotlight-overlay"></div>Power BI &amp; DAX</div>
+      <div class="skill-card glow-card"><div class="spotlight-overlay"></div>Tableau Dashboards</div>
+      <div class="skill-card glow-card"><div class="spotlight-overlay"></div>Python / Pandas</div>
+      <div class="skill-card glow-card"><div class="spotlight-overlay"></div>Java (OOP) Architecture</div>
+      <div class="skill-card glow-card"><div class="spotlight-overlay"></div>Next.js &amp; MongoDB Atlas</div>
+      <div class="skill-card glow-card"><div class="spotlight-overlay"></div>Client-Side Cryptography</div>
+      <div class="skill-card glow-card"><div class="spotlight-overlay"></div>SQL &amp; Relational Joins</div>
+      <div class="skill-card glow-card"><div class="spotlight-overlay"></div>Excel Executive KPIs</div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS SECTION -->
+<section id="projects">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Shipped Work</span>
+      <h2>Featured Software Systems</h2>
+      <p>Authentic dashboards, cryptographic suites, and web applications I've designed, engineered, and shipped.</p>
+    </div>
+    <div class="project-grid">
+      <!-- Project 1: BI & Analytics Suite -->
+      <div class="project-card glow-card">
+        <div class="spotlight-overlay"></div>
+        <div class="project-img-box">
+          <img src="assets/bi-analytics-dashboard.jpg?v=1" alt="BI &amp; Analytics Suite - Executive Dashboard" loading="lazy">
+        </div>
+        <div class="project-content">
+          <div>
+            <span class="project-tag">Data Analytics</span>
+            <h3>BI &amp; Analytics Suite</h3>
+            <p>Interactive executive dashboards replacing manual weekly reporting with a live single source of truth across sales and operational KPIs.</p>
+            <div class="tech-row">
+              <span class="tech-pill">Power BI</span>
+              <span class="tech-pill">Tableau</span>
+              <span class="tech-pill">Pandas</span>
+              <span class="tech-pill">SQL</span>
+            </div>
+          </div>
+          <div class="project-links-row">
+            <a href="https://github.com/SUVETHAMUKI" target="_blank" rel="noopener noreferrer" class="btn-proj-link">View GitHub Source ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2: CipherWing -->
+      <div class="project-card glow-card">
+        <div class="spotlight-overlay"></div>
+        <div class="project-img-box">
+          <img src="assets/project-cipherwing.png" alt="CipherWing - AES-256-GCM browser encryption app" loading="lazy">
+        </div>
+        <div class="project-content">
+          <div>
+            <span class="project-tag">Security &amp; Cryptography</span>
+            <h3>CipherWing</h3>
+            <p>Privacy-first, zero-trust web application performing 100% offline file encryption in browser memory using AES-256-GCM without server storage.</p>
+            <div class="tech-row">
+              <span class="tech-pill">AES-256-GCM</span>
+              <span class="tech-pill">Web Workers</span>
+              <span class="tech-pill">Web Crypto API</span>
+              <span class="tech-pill">IndexedDB</span>
+            </div>
+          </div>
+          <div class="project-links-row">
+            <a href="https://cipherwing-rose.vercel.app/login" target="_blank" rel="noopener noreferrer" class="btn-proj-link">Live Demo ↗</a>
+            <a href="https://github.com/SUVETHAMUKI/cipherwing" target="_blank" rel="noopener noreferrer" class="btn-proj-link">GitHub Source ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3: Muki Crafty Cards -->
+      <div class="project-card glow-card">
+        <div class="spotlight-overlay"></div>
+        <div class="project-img-box">
+          <img src="assets/project-craftycards.png" alt="Muki Crafty Cards - E-Commerce and Canvas Studio" loading="lazy">
+        </div>
+        <div class="project-content">
+          <div>
+            <span class="project-tag">E-Commerce &amp; Canvas</span>
+            <h3>Muki Crafty Cards</h3>
+            <p>AI-enhanced e-commerce &amp; custom greeting card studio built with Fabric.js Canvas editor, Gemini AI gifting assistant, and UPI checkout.</p>
+            <div class="tech-row">
+              <span class="tech-pill">Next.js</span>
+              <span class="tech-pill">MongoDB</span>
+              <span class="tech-pill">Fabric.js</span>
+              <span class="tech-pill">Gemini AI</span>
+            </div>
+          </div>
+          <div class="project-links-row">
+            <a href="https://muki-crafftycards.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-proj-link">Live Demo ↗</a>
+            <a href="https://github.com/SUVETHAMUKI/muki_crafftycards" target="_blank" rel="noopener noreferrer" class="btn-proj-link">GitHub Source ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 4: Halloween Game | Java OOP -->
+      <div class="project-card glow-card">
+        <div class="spotlight-overlay"></div>
+        <div class="project-img-box">
+          <img src="assets/halloween-arcade-game.png?v=3" alt="Halloween Night — Ghost Collector Arcade" loading="lazy">
+        </div>
+        <div class="project-content">
+          <div>
+            <span class="project-tag">Arcade Game Engine</span>
+            <h3>Halloween Night | Ghost Collector Arcade</h3>
+            <p>Interactive 2D spooky ghost collector arcade game with joystick controls, real-time score combo tracking, and modular Object-Oriented game engine architecture.</p>
+            <div class="tech-row">
+              <span class="tech-pill">Java</span>
+              <span class="tech-pill">OOP Architecture</span>
+              <span class="tech-pill">2D Arcade Engine</span>
+            </div>
+          </div>
+          <div class="project-links-row">
+            <a href="https://github.com/SUVETHAMUKI" target="_blank" rel="noopener noreferrer" class="btn-proj-link">View Source ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 VERIFIED CERTIFICATES SECTION -->
+<section id="certificates">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Recognition</span>
+      <h2>7 Verified Certificates &amp; Awards</h2>
+      <p>100% authentic government technical qualifications, scholarship talent hunts, arts, and science exhibition awards.</p>
+    </div>
+    <div class="cert-grid">
+      <!-- Cert 01 -->
+      <div class="cert-card glow-card">
+        <div class="spotlight-overlay"></div>
+        <div>
+          <div class="cert-icon">01</div>
+          <h4>Typewriting — English (30 WPM)</h4>
+          <span>Govt. of Tamil Nadu Technical Education</span>
+        </div>
+        <a href="assets/cert-typewriting.png" target="_blank" rel="noopener noreferrer" class="cert-link">View Original Certificate ↗</a>
+      </div>
+
+      <!-- Cert 02 -->
+      <div class="cert-card glow-card">
+        <div class="spotlight-overlay"></div>
+        <div>
+          <div class="cert-icon">02</div>
+          <h4>MYTH-2019 Merit Scholarship</h4>
+          <span>Riju &amp; PSK Classes Premier Institute</span>
+        </div>
+        <a href="assets/cert-myth.png" target="_blank" rel="noopener noreferrer" class="cert-link">View Original Certificate ↗</a>
+      </div>
+
+      <!-- Cert 03 -->
+      <div class="cert-card glow-card">
+        <div class="spotlight-overlay"></div>
+        <div>
+          <div class="cert-icon">03</div>
+          <h4>Henna Cone Making (2024)</h4>
+          <span>CWEECE (Govt. of India Autonomous - ISO 29990)</span>
+        </div>
+        <a href="assets/cert-cweece-henna.png" target="_blank" rel="noopener noreferrer" class="cert-link">View Original Certificate ↗</a>
+      </div>
+
+      <!-- Cert 04 -->
+      <div class="cert-card glow-card">
+        <div class="spotlight-overlay"></div>
+        <div>
+          <div class="cert-icon">04</div>
+          <h4>National Indian Art Contest — S13</h4>
+          <span>MSME Registered Enterprise Contest</span>
+        </div>
+        <a href="assets/cert-msme-art.png" target="_blank" rel="noopener noreferrer" class="cert-link">View Original Certificate ↗</a>
+      </div>
+
+      <!-- Cert 05 -->
+      <div class="cert-card glow-card">
+        <div class="spotlight-overlay"></div>
+        <div>
+          <div class="cert-icon">05</div>
+          <h4>Ilakkiya Semmal &amp; Drawing Winner</h4>
+          <span>Agaram Kalvi Arakkattalai, Trichy</span>
+        </div>
+        <a href="assets/cert-agaram-oviyam.jpg" target="_blank" rel="noopener noreferrer" class="cert-link">View Original Certificate ↗</a>
+      </div>
+
+      <!-- Cert 06 -->
+      <div class="cert-card glow-card">
+        <div class="spotlight-overlay"></div>
+        <div>
+          <div class="cert-icon">06</div>
+          <h4>Mime Show Competition</h4>
+          <span>Eco Club, Centre for Futures Studies, GRI</span>
+        </div>
+        <a href="assets/cert-mime.png" target="_blank" rel="noopener noreferrer" class="cert-link">View Original Certificate ↗</a>
+      </div>
+
+      <!-- Cert 07 -->
+      <div class="cert-card glow-card">
+        <div class="spotlight-overlay"></div>
+        <div>
+          <div class="cert-icon">07</div>
+          <h4>1st Prize — Science Expo (Feb 2023)</h4>
+          <span>Eco Club Science Exhibition, GRI</span>
+        </div>
+        <a href="assets/cert-ecoclub-expo.png" target="_blank" rel="noopener noreferrer" class="cert-link">View Original Certificate ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LUXURY SAPPHIRE CONTACT BLOCK -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-box">
+      <h2>Let's build strategic data workflows together</h2>
+      <p>Open to internships, entry-level roles, and collaborations across Dindigul, Chennai, Trichy, or Remote/Hybrid. Download my ISO-compliant résumés or connect directly.</p>
+      <div class="hero-cta">
+        <a href="mailto:suvethamuki73@gmail.com" class="btn btn-primary">Email Me (suvethamuki73@gmail.com) ↗</a>
+        <a href="https://www.linkedin.com/in/suvethamuki-thangaraj-18a712331/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">LinkedIn Profile ↗</a>
+        <a href="https://github.com/SUVETHAMUKI" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub Profile ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    © 2026 Suvethamuki Thangaraj — Data Analyst &amp; Software Developer. Engineered with Apple VisionOS Glass &amp; Hover Glow.
+  </div>
+</footer>
+
+<!-- DYNAMIC CURSOR SPOTLIGHT & HOVER GLASS ENGINE -->
+<script>
+  /* 1. Cursor Spotlight Tracking */
+  document.querySelectorAll('.glow-card').forEach(card => {
+    card.addEventListener('mousemove', e => {
+      const rect = card.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+      card.style.setProperty('--mouse-x', `${x}px`);
+      card.style.setProperty('--mouse-y', `${y}px`);
+    });
+  });
+
+  /* 2. Theme Toggle (Default: Dark Obsidian, Toggleable to Light) */
+  const themeToggle = document.getElementById('themeToggle');
+  themeToggle.addEventListener('click', () => {
+    const cur = document.documentElement.getAttribute('data-theme') || 'dark';
+    const next = cur === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    try { localStorage.setItem('suvii_theme_pref', next); } catch(e){}
+  });
+
+  /* 3. Load persisted theme preference if available */
+  try {
+    const saved = localStorage.getItem('suvii_theme_pref');
+    if (saved) {
+      document.documentElement.setAttribute('data-theme', saved);
+    }
+  } catch(e){}
+</script>
+
+</body>
+</html>
